@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Cell GIT</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js"></script>
+    <script src="js/index.js" defer></script>
+</head>
+
+<body onload="checkAuth()">
+
+    <header class="header">
+        <h1>College Placement Cell GIT</h1>
+    </header>
+
+    <div class="container">
+        <!-- Navigation -->
+        <div class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="company.html">Upcoming Companies</a></li>
+                <li><a href="profile.html">Students</a></li>
+                <li><a href="jobstatus.html">Job Status</a></li>
+                <li><a href="https://forms.visme.co/formsPlayer/rx9qde7o-contact-page">Contact Us</a></li>
+                <li><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <main class="main">
+            <section class="upcoming-section">
+
+                <div class="upcoming-company" data-desc="HCL is a global service-based company providing IT solutions." data-apply="https://forms.gle/hcl-apply-link">
+                    <h2>HCL</h2>
+                    <p><strong>Description:</strong> Service-based</p>
+                    <p><strong>Salary:</strong> 5 LPA</p>
+                    <p><strong>Min CGPA req:</strong> 7</p>
+                    <button class="job-desc-btn custom-button">Job Description</button>
+                    <button class="apply-btn custom-button">Apply Now</button>
+                </div>
+
+                <div class="upcoming-company" data-desc="Infosys is a leading product-based IT company." data-apply="https://forms.gle/infosys-apply-link">
+                    <h2>Infosys</h2>
+                    <p><strong>Description:</strong> Product-based</p>
+                    <p><strong>Salary:</strong> 5 LPA</p>
+                    <p><strong>Min CGPA req:</strong> 7</p>
+                    <button class="job-desc-btn custom-button">Job Description</button>
+                    <button class="apply-btn custom-button">Apply Now</button>
+                </div>
+
+                <div class="upcoming-company" data-desc="TCS is a global IT service-based company with diverse opportunities." data-apply="https://forms.gle/tcs-apply-link">
+                    <h2>TCS</h2>
+                    <p><strong>Description:</strong> Service-based</p>
+                    <p><strong>Salary:</strong> 4 LPA</p>
+                    <p><strong>Min CGPA req:</strong> 7</p>
+                    <button class="job-desc-btn custom-button">Job Description</button>
+                    <button class="apply-btn custom-button">Apply Now</button>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <!-- Job Description Modal -->
+    <div id="jobModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalCompanyName"></h2>
+            <p id="modalJobDesc"></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Copyright © 2024 College Placement Cell GIT</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,509 @@
+/* ----------------------------------------------------------
+   GLOBAL THEME — PREMIUM GLASS UI
+---------------------------------------------------------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  background-attachment: fixed;
+  color: #ffffff;
+}
+
+/* ----------------------------------------------------------
+   HEADER
+---------------------------------------------------------- */
+
+.header {
+  text-align: center;
+  padding: 25px 0;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.header h1 {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ----------------------------------------------------------
+   LAYOUT
+---------------------------------------------------------- */
+
+.container {
+  display: flex;
+  min-height: calc(100vh - 140px);
+}
+
+/* ----------------------------------------------------------
+   LEFT NAVIGATION BAR
+---------------------------------------------------------- */
+
+.nav {
+  width: 260px;
+  padding: 25px 20px;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav ul {
+  list-style: none;
+}
+
+.nav ul li {
+  margin: 18px 0;
+}
+
+.nav ul li a {
+  display: block;
+  width: 100%;
+  padding: 12px 15px;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 500;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.nav ul li a:hover,
+.nav ul li a.active {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateX(6px);
+}
+
+/* ----------------------------------------------------------
+   MAIN CONTENT AREA
+---------------------------------------------------------- */
+
+.main {
+  width: 100%;
+  padding: 40px;
+}
+
+.main h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* ----------------------------------------------------------
+   HERO SECTION (INDEX PAGE)
+---------------------------------------------------------- */
+
+.hero {
+  position: relative;
+  height: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 35px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.55);
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 35px;
+  left: 35px;
+}
+
+.hero-text h2 {
+  font-size: 40px;
+  font-weight: 700;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
+.hero-text p {
+  font-size: 20px;
+  font-weight: 400;
+  margin-top: 6px;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
+/* ----------------------------------------------------------
+   GLASS INFO CARD (ABOUT COLLEGE)
+---------------------------------------------------------- */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 35px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.glass-card h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.glass-card h3 {
+  margin-top: 20px;
+  margin-bottom: 6px;
+  font-size: 20px;
+}
+
+.glass-card ul {
+  margin-left: 20px;
+}
+
+.glass-card li {
+  margin-bottom: 6px;
+}
+
+/* ----------------------------------------------------------
+   QUICK LINKS (INDEX PAGE)
+---------------------------------------------------------- */
+
+.quick-links {
+  margin-top: 20px;
+}
+
+.quick-links h2 {
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  gap: 20px;
+}
+
+.action-btn {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 14px 22px;
+  border-radius: 14px;
+  font-size: 18px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.3);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.action-btn:hover {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,0.4);
+}
+
+/* ----------------------------------------------------------
+   CARDS (Upcoming Companies / Status / Students)
+---------------------------------------------------------- */
+
+.card,
+.upcoming-company,
+.status-card,
+.student-card {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  transition: 0.3s ease;
+  color: #fff;
+}
+
+.upcoming-company:hover,
+.status-card:hover,
+.student-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* ----------------------------------------------------------
+   BUTTONS (Global Style)
+---------------------------------------------------------- */
+
+button,
+.custom-button {
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  margin-top: 10px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  background: #00cec9;
+  color: #000;
+  transition: 0.3s;
+}
+
+button:hover,
+.custom-button:hover {
+  background: #81ecec;
+}
+
+/* Blue Button Variant */
+.btn-blue {
+  background: #0984e3;
+  color: white;
+}
+
+.btn-blue:hover {
+  background: #74b9ff;
+}
+
+/* ----------------------------------------------------------
+   STATUS BADGES
+---------------------------------------------------------- */
+
+.placed {
+  display: inline-block;
+  background: #55efc4;
+  color: #000;
+  padding: 6px 12px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.rejected {
+  display: inline-block;
+  background: #ff7675;
+  color: #000;
+  padding: 6px 12px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+/* ----------------------------------------------------------
+   FOOTER
+---------------------------------------------------------- */
+
+.footer {
+  text-align: center;
+  padding: 18px 0;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 15px;
+}
+
+/* ----------------------------------------------------------
+   RESPONSIVE DESIGN
+---------------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .nav {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav ul li a {
+    transform: none !important;
+  }
+
+  .actions {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 20px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .hero-text h2 {
+    font-size: 28px;
+  }
+}
+/* ---------- STUDENT PROFILE PAGE ---------- */
+
+.profile-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.profile-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #1e3c72;
+}
+
+/* Profile Picture */
+.profile-pic-container {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-pic-container img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.profile-pic-container input {
+    margin-top: 15px;
+}
+
+/* Form */
+#studentForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #444;
+}
+
+.form-group input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: rgba(255,255,255,0.8);
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #1e3c72;
+    box-shadow: 0 0 5px rgba(30, 60, 114, 0.4);
+}
+
+/* Save Button Full Width */
+#studentForm button {
+    grid-column: span 2;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    #studentForm {
+        grid-template-columns: 1fr;
+    }
+
+    #studentForm button {
+        grid-column: span 1;
+    }
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from { opacity: 0; translate: 0 10px; }
+    to { opacity: 1; translate: 0 0; }
+}
+/* --- PROFILE VIEW MODE --- */
+
+.profile-view {
+    max-width: 700px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-pic-large {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+}
+
+.profile-header h2 {
+    margin: 10px 0 5px;
+    font-size: 26px;
+    color: #1e3c72;
+}
+
+.profile-header p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.profile-details {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+.profile-details p {
+    margin: 12px 0;
+}
+
+.profile-details a {
+    color: #1e3c72;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cancel-btn {
+    background-color: #ca3838;
+}
+
+/* Fade */
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(5px);}
+    to {opacity:1; transform: translateY(0);}
+}
+/* style.css me add karein */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  margin: 10% auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 15px;
+  color: #fff;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: 10px; right: 15px;
+  font-size: 25px;
+  cursor: pointer;
+}
